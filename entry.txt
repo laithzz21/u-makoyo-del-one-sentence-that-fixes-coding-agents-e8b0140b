@@ -1,0 +1,1 @@
+Treat every fix as a regression risk: reproduce the failure first, change minimally, and rerun the failing case plus affected tests, quoting the actual output before claiming done.
